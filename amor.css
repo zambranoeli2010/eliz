@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #ffe6f0, #fff);
+  overflow-x: hidden;
+}
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+.galeria img {
+  width: 250px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+.carta {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff0f5;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 182, 193, 0.5);
+  text-align: center;
+}
+
+.carta h2 {
+  color: #d6336c;
+  margin-bottom: 20px;
+}
+
+.carta p {
+  color: #333;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.corazones {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.corazon {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background: url('https://i.imgur.com/3Xjz3Zz.png') no-repeat center;
+  background-size: contain;
+  animation: flotar 8s linear infinite;
+}
+
+@keyframes flotar {
+  0% { transform: translateY(100vh) scale(1); opacity: 1; }
+  100% { transform: translateY(-10vh) scale(0.5); opacity: 0; }
+}
+
+.whatsapp {
+  display: block;
+  margin: 30px auto;
+  text-align: center;
+}
+
+.whatsapp a {
+  background: #25D366;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(37, 211, 102, 0.5);
+}
+
+.amor-divino {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(to bottom, #ffe6f0, #fff);
+  border-top: 2px dashed #ff99cc;
+  font-family: 'Segoe UI', cursive;
+  animation: fadeIn 2s ease-in;
+}
+
+.amor-divino h2 {
+  font-size: 2em;
+  color: #ff4d88;
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 2px #fff;
+}
+
+.amor-divino p {
+  font-size: 1.2em;
+  color: #cc0066;
+  margin-bottom: 20px;
+}
+
+.corazones span {
+  font-size: 2em;
+  margin: 0 5px;
+  animation: float 3s infinite ease-in-out;
+  display: inline-block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}

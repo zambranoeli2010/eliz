@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para mi esposa</title>
+  <link rel="stylesheet" href="amor.css">
+</head>
+<body>
+  <div class="corazones">
+    <div class="corazon" style="left:10%; animation-delay: 0s;"></div>
+    <div class="corazon" style="left:30%; animation-delay: 2s;"></div>
+    <div class="corazon" style="left:50%; animation-delay: 4s;"></div>
+    <div class="corazon" style="left:70%; animation-delay: 1s;"></div>
+    <div class="corazon" style="left:90%; animation-delay: 3s;"></div>
+  </div>
+
+  <div class="galeria">
+    <img src="foto1.jpg" alt="Foto 1">
+    <img src="foto2.jpg" alt="Foto 2">
+    <img src="foto3.jpg" alt="Foto 3">
+    <img src="foto4.jpg" alt="Foto 4">
+    <img src="foto5.jpg" alt="Foto 5">
+  </div>
+
+  <div class="amor-divino">
+  <h2>Con amor para ti 💌</h2>
+  <p>Estas imágenes son más que recuerdos... son pedacitos de mi corazón.</p>
+  <div class="corazones">
+    <span>❤</span><span>💖</span><span>💕</span><span>💘</span><span>🌹</span>
+  </div>
+</div>
+
+  <div class="carta">
+    <h2>Para la mujer que ilumina mi vida</h2>
+    <p>
+      Amor mío,<br><br>
+      Cada día contigo es un regalo que no dejo de agradecer. En tus ojos encuentro paz, en tu sonrisa encuentro hogar, y en tu abrazo encuentro el sentido de todo lo que soy.<br><br>
+      Hemos compartido risas, silencios, caricias y sueños. Y en cada momento, mi corazón se ha enamorado más de ti. Eres mi compañera, mi amiga, mi inspiración. Eres la razón por la que creo en el amor verdadero.<br><br>
+      Gracias por tu ternura, por tu fuerza, por tu paciencia. Gracias por ser tú, tan hermosa por dentro y por fuera. Prometo seguir cuidando este amor, seguir eligiéndote cada día, y seguir construyendo contigo una vida llena de fe, alegría y propósito.<br><br>
+      Te amo con todo lo que soy. Hoy, mañana y siempre.<br><br>
+      Con todo mi corazón,<br>
+      <strong>Tu esposo, Eliezer</strong>
+    </p>
+  </div>
+
+  <div class="whatsapp">
+    <a href="https://wa.me/?text=Te%20hice%20una%20sorpresa%20especial%20💖%20Mira%20esto%3A%20[ENLACE]" target="_blank">Enviar por WhatsApp</a>
+  </div>
+  <button onclick="mostrarFoto('foto1.jpg')">Foto 1</button>
+<button onclick="mostrarFoto('foto2.jpg')">Foto 2</button>
+
+<div id="visor">
+  <img id="imagenMostrada" src="" alt="Foto" style="max-width:100%; margin-top:20px;">
+</div>
+
+<script>
+  function mostrarFoto(ruta) {
+    document.getElementById('imagenMostrada').src = ruta;
+  }
+</script>
+</body>
+</html>
